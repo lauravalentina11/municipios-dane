@@ -1,0 +1,5607 @@
+[
+  {
+    "departamento": "Amazonas",
+    "codigo_dane": "91001",
+    "municipio": "Leticia"
+  },
+  {
+    "departamento": "Amazonas",
+    "codigo_dane": "91263",
+    "municipio": "El Encanto"
+  },
+  {
+    "departamento": "Amazonas",
+    "codigo_dane": "91405",
+    "municipio": "La Chorrera"
+  },
+  {
+    "departamento": "Amazonas",
+    "codigo_dane": "91407",
+    "municipio": "La Pedrera"
+  },
+  {
+    "departamento": "Amazonas",
+    "codigo_dane": "91430",
+    "municipio": "La Victoria"
+  },
+  {
+    "departamento": "Amazonas",
+    "codigo_dane": "91460",
+    "municipio": "Miriti - Paraná"
+  },
+  {
+    "departamento": "Amazonas",
+    "codigo_dane": "91530",
+    "municipio": "Puerto Alegría"
+  },
+  {
+    "departamento": "Amazonas",
+    "codigo_dane": "91536",
+    "municipio": "Puerto Arica"
+  },
+  {
+    "departamento": "Amazonas",
+    "codigo_dane": "91540",
+    "municipio": "Puerto Nariño"
+  },
+  {
+    "departamento": "Amazonas",
+    "codigo_dane": "91669",
+    "municipio": "Puerto Santander"
+  },
+  {
+    "departamento": "Amazonas",
+    "codigo_dane": "91798",
+    "municipio": "Tarapacá"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05001",
+    "municipio": "Medellín"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05002",
+    "municipio": "Abejorral"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05004",
+    "municipio": "Abriaquí"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05021",
+    "municipio": "Alejandría"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05030",
+    "municipio": "Amagá"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05031",
+    "municipio": "Amalfi"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05034",
+    "municipio": "Andes"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05036",
+    "municipio": "Angelópolis"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05038",
+    "municipio": "Angostura"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05040",
+    "municipio": "Anorí"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05042",
+    "municipio": "Santafé De Antioquia"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05044",
+    "municipio": "Anza"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05045",
+    "municipio": "Apartadó"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05051",
+    "municipio": "Arboletes"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05055",
+    "municipio": "Argelia"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05059",
+    "municipio": "Armenia"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05079",
+    "municipio": "Barbosa"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05086",
+    "municipio": "Belmira"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05088",
+    "municipio": "Bello"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05091",
+    "municipio": "Betania"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05093",
+    "municipio": "Betulia"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05101",
+    "municipio": "Ciudad Bolívar"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05107",
+    "municipio": "Briceño"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05113",
+    "municipio": "Buriticá"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05120",
+    "municipio": "Cáceres"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05125",
+    "municipio": "Caicedo"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05129",
+    "municipio": "Caldas"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05134",
+    "municipio": "Campamento"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05138",
+    "municipio": "Cañasgordas"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05142",
+    "municipio": "Caracolí"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05145",
+    "municipio": "Caramanta"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05147",
+    "municipio": "Carepa"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05148",
+    "municipio": "El Carmen De Viboral"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05150",
+    "municipio": "Carolina"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05154",
+    "municipio": "Caucasia"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05172",
+    "municipio": "Chigorodó"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05190",
+    "municipio": "Cisneros"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05197",
+    "municipio": "Cocorná"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05206",
+    "municipio": "Concepción"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05209",
+    "municipio": "Concordia"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05212",
+    "municipio": "Copacabana"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05234",
+    "municipio": "Dabeiba"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05237",
+    "municipio": "Donmatías"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05240",
+    "municipio": "Ebéjico"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05250",
+    "municipio": "El Bagre"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05264",
+    "municipio": "Entrerrios"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05266",
+    "municipio": "Envigado"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05282",
+    "municipio": "Fredonia"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05284",
+    "municipio": "Frontino"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05306",
+    "municipio": "Giraldo"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05308",
+    "municipio": "Girardota"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05310",
+    "municipio": "Gómez Plata"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05313",
+    "municipio": "Granada"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05315",
+    "municipio": "Guadalupe"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05318",
+    "municipio": "Guarne"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05321",
+    "municipio": "Guatape"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05347",
+    "municipio": "Heliconia"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05353",
+    "municipio": "Hispania"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05360",
+    "municipio": "Itagui"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05361",
+    "municipio": "Ituango"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05364",
+    "municipio": "Jardín"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05368",
+    "municipio": "Jericó"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05376",
+    "municipio": "La Ceja"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05380",
+    "municipio": "La Estrella"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05390",
+    "municipio": "La Pintada"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05400",
+    "municipio": "La Unión"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05411",
+    "municipio": "Liborina"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05425",
+    "municipio": "Maceo"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05440",
+    "municipio": "Marinilla"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05467",
+    "municipio": "Montebello"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05475",
+    "municipio": "Murindó"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05480",
+    "municipio": "Mutatá"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05483",
+    "municipio": "Nariño"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05490",
+    "municipio": "Necoclí"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05495",
+    "municipio": "Nechí"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05501",
+    "municipio": "Olaya"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05541",
+    "municipio": "Peñol"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05543",
+    "municipio": "Peque"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05576",
+    "municipio": "Pueblorrico"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05579",
+    "municipio": "Puerto Berrío"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05585",
+    "municipio": "Puerto Nare"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05591",
+    "municipio": "Puerto Triunfo"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05604",
+    "municipio": "Remedios"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05607",
+    "municipio": "Retiro"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05615",
+    "municipio": "Rionegro"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05628",
+    "municipio": "Sabanalarga"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05631",
+    "municipio": "Sabaneta"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05642",
+    "municipio": "Salgar"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05647",
+    "municipio": "San Andrés De Cuerquía"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05649",
+    "municipio": "San Carlos"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05652",
+    "municipio": "San Francisco"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05656",
+    "municipio": "San Jerónimo"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05658",
+    "municipio": "San José De La Montaña"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05659",
+    "municipio": "San Juan De Urabá"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05660",
+    "municipio": "San Luis"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05664",
+    "municipio": "San Pedro De Los Milagros"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05665",
+    "municipio": "San Pedro De Uraba"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05667",
+    "municipio": "San Rafael"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05670",
+    "municipio": "San Roque"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05674",
+    "municipio": "San Vicente"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05679",
+    "municipio": "Santa Bárbara"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05686",
+    "municipio": "Santa Rosa De Osos"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05690",
+    "municipio": "Santo Domingo"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05697",
+    "municipio": "El Santuario"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05736",
+    "municipio": "Segovia"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05756",
+    "municipio": "Sonson"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05761",
+    "municipio": "Sopetrán"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05789",
+    "municipio": "Támesis"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05790",
+    "municipio": "Tarazá"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05792",
+    "municipio": "Tarso"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05809",
+    "municipio": "Titiribí"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05819",
+    "municipio": "Toledo"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05837",
+    "municipio": "Turbo"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05842",
+    "municipio": "Uramita"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05847",
+    "municipio": "Urrao"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05854",
+    "municipio": "Valdivia"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05856",
+    "municipio": "Valparaíso"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05858",
+    "municipio": "Vegachí"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05861",
+    "municipio": "Venecia"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05873",
+    "municipio": "Vigía Del Fuerte"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05885",
+    "municipio": "Yalí"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05887",
+    "municipio": "Yarumal"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05890",
+    "municipio": "Yolombó"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05893",
+    "municipio": "Yondó"
+  },
+  {
+    "departamento": "Antioquia",
+    "codigo_dane": "05895",
+    "municipio": "Zaragoza"
+  },
+  {
+    "departamento": "Arauca",
+    "codigo_dane": "81001",
+    "municipio": "Arauca"
+  },
+  {
+    "departamento": "Arauca",
+    "codigo_dane": "81065",
+    "municipio": "Arauquita"
+  },
+  {
+    "departamento": "Arauca",
+    "codigo_dane": "81220",
+    "municipio": "Cravo Norte"
+  },
+  {
+    "departamento": "Arauca",
+    "codigo_dane": "81300",
+    "municipio": "Fortul"
+  },
+  {
+    "departamento": "Arauca",
+    "codigo_dane": "81591",
+    "municipio": "Puerto Rondón"
+  },
+  {
+    "departamento": "Arauca",
+    "codigo_dane": "81736",
+    "municipio": "Saravena"
+  },
+  {
+    "departamento": "Arauca",
+    "codigo_dane": "81794",
+    "municipio": "Tame"
+  },
+  {
+    "departamento": "Atlantico",
+    "codigo_dane": "08001",
+    "municipio": "Barranquilla"
+  },
+  {
+    "departamento": "Atlantico",
+    "codigo_dane": "08078",
+    "municipio": "Baranoa"
+  },
+  {
+    "departamento": "Atlantico",
+    "codigo_dane": "08137",
+    "municipio": "Campo De La Cruz"
+  },
+  {
+    "departamento": "Atlantico",
+    "codigo_dane": "08141",
+    "municipio": "Candelaria"
+  },
+  {
+    "departamento": "Atlantico",
+    "codigo_dane": "08296",
+    "municipio": "Galapa"
+  },
+  {
+    "departamento": "Atlantico",
+    "codigo_dane": "08372",
+    "municipio": "Juan De Acosta"
+  },
+  {
+    "departamento": "Atlantico",
+    "codigo_dane": "08421",
+    "municipio": "Luruaco"
+  },
+  {
+    "departamento": "Atlantico",
+    "codigo_dane": "08433",
+    "municipio": "Malambo"
+  },
+  {
+    "departamento": "Atlantico",
+    "codigo_dane": "08436",
+    "municipio": "Manatí"
+  },
+  {
+    "departamento": "Atlantico",
+    "codigo_dane": "08520",
+    "municipio": "Palmar De Varela"
+  },
+  {
+    "departamento": "Atlantico",
+    "codigo_dane": "08549",
+    "municipio": "Piojó"
+  },
+  {
+    "departamento": "Atlantico",
+    "codigo_dane": "08558",
+    "municipio": "Polonuevo"
+  },
+  {
+    "departamento": "Atlantico",
+    "codigo_dane": "08560",
+    "municipio": "Ponedera"
+  },
+  {
+    "departamento": "Atlantico",
+    "codigo_dane": "08573",
+    "municipio": "Puerto Colombia"
+  },
+  {
+    "departamento": "Atlantico",
+    "codigo_dane": "08606",
+    "municipio": "Repelón"
+  },
+  {
+    "departamento": "Atlantico",
+    "codigo_dane": "08634",
+    "municipio": "Sabanagrande"
+  },
+  {
+    "departamento": "Atlantico",
+    "codigo_dane": "08638",
+    "municipio": "Sabanalarga"
+  },
+  {
+    "departamento": "Atlantico",
+    "codigo_dane": "08675",
+    "municipio": "Santa Lucía"
+  },
+  {
+    "departamento": "Atlantico",
+    "codigo_dane": "08685",
+    "municipio": "Santo Tomás"
+  },
+  {
+    "departamento": "Atlantico",
+    "codigo_dane": "08758",
+    "municipio": "Soledad"
+  },
+  {
+    "departamento": "Atlantico",
+    "codigo_dane": "08770",
+    "municipio": "Suan"
+  },
+  {
+    "departamento": "Atlantico",
+    "codigo_dane": "08832",
+    "municipio": "Tubará"
+  },
+  {
+    "departamento": "Atlantico",
+    "codigo_dane": "08849",
+    "municipio": "Usiacurí"
+  },
+  {
+    "departamento": "Bolivar",
+    "codigo_dane": "13001",
+    "municipio": "Cartagena"
+  },
+  {
+    "departamento": "Bolivar",
+    "codigo_dane": "13006",
+    "municipio": "Achí"
+  },
+  {
+    "departamento": "Bolivar",
+    "codigo_dane": "13030",
+    "municipio": "Altos Del Rosario"
+  },
+  {
+    "departamento": "Bolivar",
+    "codigo_dane": "13042",
+    "municipio": "Arenal"
+  },
+  {
+    "departamento": "Bolivar",
+    "codigo_dane": "13052",
+    "municipio": "Arjona"
+  },
+  {
+    "departamento": "Bolivar",
+    "codigo_dane": "13062",
+    "municipio": "Arroyohondo"
+  },
+  {
+    "departamento": "Bolivar",
+    "codigo_dane": "13074",
+    "municipio": "Barranco De Loba"
+  },
+  {
+    "departamento": "Bolivar",
+    "codigo_dane": "13140",
+    "municipio": "Calamar"
+  },
+  {
+    "departamento": "Bolivar",
+    "codigo_dane": "13160",
+    "municipio": "Cantagallo"
+  },
+  {
+    "departamento": "Bolivar",
+    "codigo_dane": "13188",
+    "municipio": "Cicuco"
+  },
+  {
+    "departamento": "Bolivar",
+    "codigo_dane": "13212",
+    "municipio": "Córdoba"
+  },
+  {
+    "departamento": "Bolivar",
+    "codigo_dane": "13222",
+    "municipio": "Clemencia"
+  },
+  {
+    "departamento": "Bolivar",
+    "codigo_dane": "13244",
+    "municipio": "El Carmen De Bolívar"
+  },
+  {
+    "departamento": "Bolivar",
+    "codigo_dane": "13248",
+    "municipio": "El Guamo"
+  },
+  {
+    "departamento": "Bolivar",
+    "codigo_dane": "13268",
+    "municipio": "El Peñón"
+  },
+  {
+    "departamento": "Bolivar",
+    "codigo_dane": "13300",
+    "municipio": "Hatillo De Loba"
+  },
+  {
+    "departamento": "Bolivar",
+    "codigo_dane": "13430",
+    "municipio": "Magangué"
+  },
+  {
+    "departamento": "Bolivar",
+    "codigo_dane": "13433",
+    "municipio": "Mahates"
+  },
+  {
+    "departamento": "Bolivar",
+    "codigo_dane": "13440",
+    "municipio": "Margarita"
+  },
+  {
+    "departamento": "Bolivar",
+    "codigo_dane": "13442",
+    "municipio": "María La Baja"
+  },
+  {
+    "departamento": "Bolivar",
+    "codigo_dane": "13458",
+    "municipio": "Montecristo"
+  },
+  {
+    "departamento": "Bolivar",
+    "codigo_dane": "13468",
+    "municipio": "Mompós"
+  },
+  {
+    "departamento": "Bolivar",
+    "codigo_dane": "13473",
+    "municipio": "Morales"
+  },
+  {
+    "departamento": "Bolivar",
+    "codigo_dane": "13490",
+    "municipio": "Norosí"
+  },
+  {
+    "departamento": "Bolivar",
+    "codigo_dane": "13549",
+    "municipio": "Pinillos"
+  },
+  {
+    "departamento": "Bolivar",
+    "codigo_dane": "13580",
+    "municipio": "Regidor"
+  },
+  {
+    "departamento": "Bolivar",
+    "codigo_dane": "13600",
+    "municipio": "Río Viejo"
+  },
+  {
+    "departamento": "Bolivar",
+    "codigo_dane": "13620",
+    "municipio": "San Cristóbal"
+  },
+  {
+    "departamento": "Bolivar",
+    "codigo_dane": "13647",
+    "municipio": "San Estanislao"
+  },
+  {
+    "departamento": "Bolivar",
+    "codigo_dane": "13650",
+    "municipio": "San Fernando"
+  },
+  {
+    "departamento": "Bolivar",
+    "codigo_dane": "13654",
+    "municipio": "San Jacinto"
+  },
+  {
+    "departamento": "Bolivar",
+    "codigo_dane": "13655",
+    "municipio": "San Jacinto Del Cauca"
+  },
+  {
+    "departamento": "Bolivar",
+    "codigo_dane": "13657",
+    "municipio": "San Juan Nepomuceno"
+  },
+  {
+    "departamento": "Bolivar",
+    "codigo_dane": "13667",
+    "municipio": "San Martín De Loba"
+  },
+  {
+    "departamento": "Bolivar",
+    "codigo_dane": "13670",
+    "municipio": "San Pablo"
+  },
+  {
+    "departamento": "Bolivar",
+    "codigo_dane": "13673",
+    "municipio": "Santa Catalina"
+  },
+  {
+    "departamento": "Bolivar",
+    "codigo_dane": "13683",
+    "municipio": "Santa Rosa"
+  },
+  {
+    "departamento": "Bolivar",
+    "codigo_dane": "13688",
+    "municipio": "Santa Rosa Del Sur"
+  },
+  {
+    "departamento": "Bolivar",
+    "codigo_dane": "13744",
+    "municipio": "Simití"
+  },
+  {
+    "departamento": "Bolivar",
+    "codigo_dane": "13760",
+    "municipio": "Soplaviento"
+  },
+  {
+    "departamento": "Bolivar",
+    "codigo_dane": "13780",
+    "municipio": "Talaigua Nuevo"
+  },
+  {
+    "departamento": "Bolivar",
+    "codigo_dane": "13810",
+    "municipio": "Tiquisio"
+  },
+  {
+    "departamento": "Bolivar",
+    "codigo_dane": "13836",
+    "municipio": "Turbaco"
+  },
+  {
+    "departamento": "Bolivar",
+    "codigo_dane": "13838",
+    "municipio": "Turbaná"
+  },
+  {
+    "departamento": "Bolivar",
+    "codigo_dane": "13873",
+    "municipio": "Villanueva"
+  },
+  {
+    "departamento": "Bolivar",
+    "codigo_dane": "13894",
+    "municipio": "Zambrano"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15001",
+    "municipio": "Tunja"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15022",
+    "municipio": "Almeida"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15047",
+    "municipio": "Aquitania"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15051",
+    "municipio": "Arcabuco"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15087",
+    "municipio": "Belén"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15090",
+    "municipio": "Berbeo"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15092",
+    "municipio": "Betéitiva"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15097",
+    "municipio": "Boavita"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15104",
+    "municipio": "Boyacá"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15106",
+    "municipio": "Briceño"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15109",
+    "municipio": "Buenavista"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15114",
+    "municipio": "Busbanzá"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15131",
+    "municipio": "Caldas"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15135",
+    "municipio": "Campohermoso"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15162",
+    "municipio": "Cerinza"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15172",
+    "municipio": "Chinavita"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15176",
+    "municipio": "Chiquinquirá"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15180",
+    "municipio": "Chiscas"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15183",
+    "municipio": "Chita"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15185",
+    "municipio": "Chitaraque"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15187",
+    "municipio": "Chivatá"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15189",
+    "municipio": "Ciénega"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15204",
+    "municipio": "Cómbita"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15212",
+    "municipio": "Coper"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15215",
+    "municipio": "Corrales"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15218",
+    "municipio": "Covarachía"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15223",
+    "municipio": "Cubará"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15224",
+    "municipio": "Cucaita"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15226",
+    "municipio": "Cuítiva"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15232",
+    "municipio": "Chíquiza"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15236",
+    "municipio": "Chivor"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15238",
+    "municipio": "Duitama"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15244",
+    "municipio": "El Cocuy"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15248",
+    "municipio": "El Espino"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15272",
+    "municipio": "Firavitoba"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15276",
+    "municipio": "Floresta"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15293",
+    "municipio": "Gachantivá"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15296",
+    "municipio": "Gameza"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15299",
+    "municipio": "Garagoa"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15317",
+    "municipio": "Guacamayas"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15322",
+    "municipio": "Guateque"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15325",
+    "municipio": "Guayatá"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15332",
+    "municipio": "Güicán"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15362",
+    "municipio": "Iza"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15367",
+    "municipio": "Jenesano"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15368",
+    "municipio": "Jericó"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15377",
+    "municipio": "Labranzagrande"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15380",
+    "municipio": "La Capilla"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15401",
+    "municipio": "La Victoria"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15403",
+    "municipio": "La Uvita"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15407",
+    "municipio": "Villa De Leyva"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15425",
+    "municipio": "Macanal"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15442",
+    "municipio": "Maripí"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15455",
+    "municipio": "Miraflores"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15464",
+    "municipio": "Mongua"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15466",
+    "municipio": "Monguí"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15469",
+    "municipio": "Moniquirá"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15476",
+    "municipio": "Motavita"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15480",
+    "municipio": "Muzo"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15491",
+    "municipio": "Nobsa"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15494",
+    "municipio": "Nuevo Colón"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15500",
+    "municipio": "Oicatá"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15507",
+    "municipio": "Otanche"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15511",
+    "municipio": "Pachavita"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15514",
+    "municipio": "Páez"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15516",
+    "municipio": "Paipa"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15518",
+    "municipio": "Pajarito"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15522",
+    "municipio": "Panqueba"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15531",
+    "municipio": "Pauna"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15533",
+    "municipio": "Paya"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15537",
+    "municipio": "Paz De Río"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15542",
+    "municipio": "Pesca"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15550",
+    "municipio": "Pisba"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15572",
+    "municipio": "Puerto Boyacá"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15580",
+    "municipio": "Quípama"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15599",
+    "municipio": "Ramiriquí"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15600",
+    "municipio": "Ráquira"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15621",
+    "municipio": "Rondón"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15632",
+    "municipio": "Saboyá"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15638",
+    "municipio": "Sáchica"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15646",
+    "municipio": "Samacá"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15660",
+    "municipio": "San Eduardo"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15664",
+    "municipio": "San José De Pare"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15667",
+    "municipio": "San Luis De Gaceno"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15673",
+    "municipio": "San Mateo"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15676",
+    "municipio": "San Miguel De Sema"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15681",
+    "municipio": "San Pablo De Borbur"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15686",
+    "municipio": "Santana"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15690",
+    "municipio": "Santa María"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15693",
+    "municipio": "Santa Rosa De Viterbo"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15696",
+    "municipio": "Santa Sofía"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15720",
+    "municipio": "Sativanorte"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15723",
+    "municipio": "Sativasur"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15740",
+    "municipio": "Siachoque"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15753",
+    "municipio": "Soatá"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15755",
+    "municipio": "Socotá"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15757",
+    "municipio": "Socha"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15759",
+    "municipio": "Sogamoso"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15761",
+    "municipio": "Somondoco"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15762",
+    "municipio": "Sora"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15763",
+    "municipio": "Sotaquirá"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15764",
+    "municipio": "Soracá"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15774",
+    "municipio": "Susacón"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15776",
+    "municipio": "Sutamarchán"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15778",
+    "municipio": "Sutatenza"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15790",
+    "municipio": "Tasco"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15798",
+    "municipio": "Tenza"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15804",
+    "municipio": "Tibaná"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15806",
+    "municipio": "Tibasosa"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15808",
+    "municipio": "Tinjacá"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15810",
+    "municipio": "Tipacoque"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15814",
+    "municipio": "Toca"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15816",
+    "municipio": "Togüí"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15820",
+    "municipio": "Tópaga"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15822",
+    "municipio": "Tota"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15832",
+    "municipio": "Tununguá"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15835",
+    "municipio": "Turmequé"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15837",
+    "municipio": "Tuta"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15839",
+    "municipio": "Tutazá"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15842",
+    "municipio": "Umbita"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15861",
+    "municipio": "Ventaquemada"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15879",
+    "municipio": "Viracachá"
+  },
+  {
+    "departamento": "Boyaca",
+    "codigo_dane": "15897",
+    "municipio": "Zetaquira"
+  },
+  {
+    "departamento": "Caldas",
+    "codigo_dane": "17001",
+    "municipio": "Manizales"
+  },
+  {
+    "departamento": "Caldas",
+    "codigo_dane": "17013",
+    "municipio": "Aguadas"
+  },
+  {
+    "departamento": "Caldas",
+    "codigo_dane": "17042",
+    "municipio": "Anserma"
+  },
+  {
+    "departamento": "Caldas",
+    "codigo_dane": "17050",
+    "municipio": "Aranzazu"
+  },
+  {
+    "departamento": "Caldas",
+    "codigo_dane": "17088",
+    "municipio": "Belalcázar"
+  },
+  {
+    "departamento": "Caldas",
+    "codigo_dane": "17174",
+    "municipio": "Chinchiná"
+  },
+  {
+    "departamento": "Caldas",
+    "codigo_dane": "17272",
+    "municipio": "Filadelfia"
+  },
+  {
+    "departamento": "Caldas",
+    "codigo_dane": "17380",
+    "municipio": "La Dorada"
+  },
+  {
+    "departamento": "Caldas",
+    "codigo_dane": "17388",
+    "municipio": "La Merced"
+  },
+  {
+    "departamento": "Caldas",
+    "codigo_dane": "17433",
+    "municipio": "Manzanares"
+  },
+  {
+    "departamento": "Caldas",
+    "codigo_dane": "17442",
+    "municipio": "Marmato"
+  },
+  {
+    "departamento": "Caldas",
+    "codigo_dane": "17444",
+    "municipio": "Marquetalia"
+  },
+  {
+    "departamento": "Caldas",
+    "codigo_dane": "17446",
+    "municipio": "Marulanda"
+  },
+  {
+    "departamento": "Caldas",
+    "codigo_dane": "17486",
+    "municipio": "Neira"
+  },
+  {
+    "departamento": "Caldas",
+    "codigo_dane": "17495",
+    "municipio": "Norcasia"
+  },
+  {
+    "departamento": "Caldas",
+    "codigo_dane": "17513",
+    "municipio": "Pácora"
+  },
+  {
+    "departamento": "Caldas",
+    "codigo_dane": "17524",
+    "municipio": "Palestina"
+  },
+  {
+    "departamento": "Caldas",
+    "codigo_dane": "17541",
+    "municipio": "Pensilvania"
+  },
+  {
+    "departamento": "Caldas",
+    "codigo_dane": "17614",
+    "municipio": "Riosucio"
+  },
+  {
+    "departamento": "Caldas",
+    "codigo_dane": "17616",
+    "municipio": "Risaralda"
+  },
+  {
+    "departamento": "Caldas",
+    "codigo_dane": "17653",
+    "municipio": "Salamina"
+  },
+  {
+    "departamento": "Caldas",
+    "codigo_dane": "17662",
+    "municipio": "Samaná"
+  },
+  {
+    "departamento": "Caldas",
+    "codigo_dane": "17665",
+    "municipio": "San José"
+  },
+  {
+    "departamento": "Caldas",
+    "codigo_dane": "17777",
+    "municipio": "Supía"
+  },
+  {
+    "departamento": "Caldas",
+    "codigo_dane": "17867",
+    "municipio": "Victoria"
+  },
+  {
+    "departamento": "Caldas",
+    "codigo_dane": "17873",
+    "municipio": "Villamaría"
+  },
+  {
+    "departamento": "Caldas",
+    "codigo_dane": "17877",
+    "municipio": "Viterbo"
+  },
+  {
+    "departamento": "Caqueta",
+    "codigo_dane": "18001",
+    "municipio": "Florencia"
+  },
+  {
+    "departamento": "Caqueta",
+    "codigo_dane": "18029",
+    "municipio": "Albania"
+  },
+  {
+    "departamento": "Caqueta",
+    "codigo_dane": "18094",
+    "municipio": "Belén De Los Andaquíes"
+  },
+  {
+    "departamento": "Caqueta",
+    "codigo_dane": "18150",
+    "municipio": "Cartagena Del Chairá"
+  },
+  {
+    "departamento": "Caqueta",
+    "codigo_dane": "18205",
+    "municipio": "Curillo"
+  },
+  {
+    "departamento": "Caqueta",
+    "codigo_dane": "18247",
+    "municipio": "El Doncello"
+  },
+  {
+    "departamento": "Caqueta",
+    "codigo_dane": "18256",
+    "municipio": "El Paujil"
+  },
+  {
+    "departamento": "Caqueta",
+    "codigo_dane": "18410",
+    "municipio": "La Montañita"
+  },
+  {
+    "departamento": "Caqueta",
+    "codigo_dane": "18460",
+    "municipio": "Milán"
+  },
+  {
+    "departamento": "Caqueta",
+    "codigo_dane": "18479",
+    "municipio": "Morelia"
+  },
+  {
+    "departamento": "Caqueta",
+    "codigo_dane": "18592",
+    "municipio": "Puerto Rico"
+  },
+  {
+    "departamento": "Caqueta",
+    "codigo_dane": "18610",
+    "municipio": "San José Del Fragua"
+  },
+  {
+    "departamento": "Caqueta",
+    "codigo_dane": "18753",
+    "municipio": "San Vicente Del Caguán"
+  },
+  {
+    "departamento": "Caqueta",
+    "codigo_dane": "18756",
+    "municipio": "Solano"
+  },
+  {
+    "departamento": "Caqueta",
+    "codigo_dane": "18785",
+    "municipio": "Solita"
+  },
+  {
+    "departamento": "Caqueta",
+    "codigo_dane": "18860",
+    "municipio": "Valparaíso"
+  },
+  {
+    "departamento": "Casanare",
+    "codigo_dane": "85001",
+    "municipio": "Yopal"
+  },
+  {
+    "departamento": "Casanare",
+    "codigo_dane": "85010",
+    "municipio": "Aguazul"
+  },
+  {
+    "departamento": "Casanare",
+    "codigo_dane": "85015",
+    "municipio": "Chameza"
+  },
+  {
+    "departamento": "Casanare",
+    "codigo_dane": "85125",
+    "municipio": "Hato Corozal"
+  },
+  {
+    "departamento": "Casanare",
+    "codigo_dane": "85136",
+    "municipio": "La Salina"
+  },
+  {
+    "departamento": "Casanare",
+    "codigo_dane": "85139",
+    "municipio": "Maní"
+  },
+  {
+    "departamento": "Casanare",
+    "codigo_dane": "85162",
+    "municipio": "Monterrey"
+  },
+  {
+    "departamento": "Casanare",
+    "codigo_dane": "85225",
+    "municipio": "Nunchía"
+  },
+  {
+    "departamento": "Casanare",
+    "codigo_dane": "85230",
+    "municipio": "Orocué"
+  },
+  {
+    "departamento": "Casanare",
+    "codigo_dane": "85250",
+    "municipio": "Paz De Ariporo"
+  },
+  {
+    "departamento": "Casanare",
+    "codigo_dane": "85263",
+    "municipio": "Pore"
+  },
+  {
+    "departamento": "Casanare",
+    "codigo_dane": "85279",
+    "municipio": "Recetor"
+  },
+  {
+    "departamento": "Casanare",
+    "codigo_dane": "85300",
+    "municipio": "Sabanalarga"
+  },
+  {
+    "departamento": "Casanare",
+    "codigo_dane": "85315",
+    "municipio": "Sácama"
+  },
+  {
+    "departamento": "Casanare",
+    "codigo_dane": "85325",
+    "municipio": "San Luis De Palenque"
+  },
+  {
+    "departamento": "Casanare",
+    "codigo_dane": "85400",
+    "municipio": "Támara"
+  },
+  {
+    "departamento": "Casanare",
+    "codigo_dane": "85410",
+    "municipio": "Tauramena"
+  },
+  {
+    "departamento": "Casanare",
+    "codigo_dane": "85430",
+    "municipio": "Trinidad"
+  },
+  {
+    "departamento": "Casanare",
+    "codigo_dane": "85440",
+    "municipio": "Villanueva"
+  },
+  {
+    "departamento": "Cauca",
+    "codigo_dane": "19001",
+    "municipio": "Popayán"
+  },
+  {
+    "departamento": "Cauca",
+    "codigo_dane": "19022",
+    "municipio": "Almaguer"
+  },
+  {
+    "departamento": "Cauca",
+    "codigo_dane": "19050",
+    "municipio": "Argelia"
+  },
+  {
+    "departamento": "Cauca",
+    "codigo_dane": "19075",
+    "municipio": "Balboa"
+  },
+  {
+    "departamento": "Cauca",
+    "codigo_dane": "19100",
+    "municipio": "Bolívar"
+  },
+  {
+    "departamento": "Cauca",
+    "codigo_dane": "19110",
+    "municipio": "Buenos Aires"
+  },
+  {
+    "departamento": "Cauca",
+    "codigo_dane": "19130",
+    "municipio": "Cajibío"
+  },
+  {
+    "departamento": "Cauca",
+    "codigo_dane": "19137",
+    "municipio": "Caldono"
+  },
+  {
+    "departamento": "Cauca",
+    "codigo_dane": "19142",
+    "municipio": "Caloto"
+  },
+  {
+    "departamento": "Cauca",
+    "codigo_dane": "19212",
+    "municipio": "Corinto"
+  },
+  {
+    "departamento": "Cauca",
+    "codigo_dane": "19256",
+    "municipio": "El Tambo"
+  },
+  {
+    "departamento": "Cauca",
+    "codigo_dane": "19290",
+    "municipio": "Florencia"
+  },
+  {
+    "departamento": "Cauca",
+    "codigo_dane": "19300",
+    "municipio": "Guachené"
+  },
+  {
+    "departamento": "Cauca",
+    "codigo_dane": "19318",
+    "municipio": "Guapi"
+  },
+  {
+    "departamento": "Cauca",
+    "codigo_dane": "19355",
+    "municipio": "Inzá"
+  },
+  {
+    "departamento": "Cauca",
+    "codigo_dane": "19364",
+    "municipio": "Jambaló"
+  },
+  {
+    "departamento": "Cauca",
+    "codigo_dane": "19392",
+    "municipio": "La Sierra"
+  },
+  {
+    "departamento": "Cauca",
+    "codigo_dane": "19397",
+    "municipio": "La Vega"
+  },
+  {
+    "departamento": "Cauca",
+    "codigo_dane": "19418",
+    "municipio": "López"
+  },
+  {
+    "departamento": "Cauca",
+    "codigo_dane": "19450",
+    "municipio": "Mercaderes"
+  },
+  {
+    "departamento": "Cauca",
+    "codigo_dane": "19455",
+    "municipio": "Miranda"
+  },
+  {
+    "departamento": "Cauca",
+    "codigo_dane": "19473",
+    "municipio": "Morales"
+  },
+  {
+    "departamento": "Cauca",
+    "codigo_dane": "19513",
+    "municipio": "Padilla"
+  },
+  {
+    "departamento": "Cauca",
+    "codigo_dane": "19517",
+    "municipio": "Paez"
+  },
+  {
+    "departamento": "Cauca",
+    "codigo_dane": "19532",
+    "municipio": "Patía"
+  },
+  {
+    "departamento": "Cauca",
+    "codigo_dane": "19533",
+    "municipio": "Piamonte"
+  },
+  {
+    "departamento": "Cauca",
+    "codigo_dane": "19548",
+    "municipio": "Piendamó"
+  },
+  {
+    "departamento": "Cauca",
+    "codigo_dane": "19573",
+    "municipio": "Puerto Tejada"
+  },
+  {
+    "departamento": "Cauca",
+    "codigo_dane": "19585",
+    "municipio": "Puracé"
+  },
+  {
+    "departamento": "Cauca",
+    "codigo_dane": "19622",
+    "municipio": "Rosas"
+  },
+  {
+    "departamento": "Cauca",
+    "codigo_dane": "19693",
+    "municipio": "San Sebastián"
+  },
+  {
+    "departamento": "Cauca",
+    "codigo_dane": "19698",
+    "municipio": "Santander De Quilichao"
+  },
+  {
+    "departamento": "Cauca",
+    "codigo_dane": "19701",
+    "municipio": "Santa Rosa"
+  },
+  {
+    "departamento": "Cauca",
+    "codigo_dane": "19743",
+    "municipio": "Silvia"
+  },
+  {
+    "departamento": "Cauca",
+    "codigo_dane": "19760",
+    "municipio": "Sotara"
+  },
+  {
+    "departamento": "Cauca",
+    "codigo_dane": "19780",
+    "municipio": "Suárez"
+  },
+  {
+    "departamento": "Cauca",
+    "codigo_dane": "19785",
+    "municipio": "Sucre"
+  },
+  {
+    "departamento": "Cauca",
+    "codigo_dane": "19807",
+    "municipio": "Timbío"
+  },
+  {
+    "departamento": "Cauca",
+    "codigo_dane": "19809",
+    "municipio": "Timbiquí"
+  },
+  {
+    "departamento": "Cauca",
+    "codigo_dane": "19821",
+    "municipio": "Toribio"
+  },
+  {
+    "departamento": "Cauca",
+    "codigo_dane": "19824",
+    "municipio": "Totoró"
+  },
+  {
+    "departamento": "Cauca",
+    "codigo_dane": "19845",
+    "municipio": "Villa Rica"
+  },
+  {
+    "departamento": "Cesar",
+    "codigo_dane": "20001",
+    "municipio": "Valledupar"
+  },
+  {
+    "departamento": "Cesar",
+    "codigo_dane": "20011",
+    "municipio": "Aguachica"
+  },
+  {
+    "departamento": "Cesar",
+    "codigo_dane": "20013",
+    "municipio": "Agustín Codazzi"
+  },
+  {
+    "departamento": "Cesar",
+    "codigo_dane": "20032",
+    "municipio": "Astrea"
+  },
+  {
+    "departamento": "Cesar",
+    "codigo_dane": "20045",
+    "municipio": "Becerril"
+  },
+  {
+    "departamento": "Cesar",
+    "codigo_dane": "20060",
+    "municipio": "Bosconia"
+  },
+  {
+    "departamento": "Cesar",
+    "codigo_dane": "20175",
+    "municipio": "Chimichagua"
+  },
+  {
+    "departamento": "Cesar",
+    "codigo_dane": "20178",
+    "municipio": "Chiriguaná"
+  },
+  {
+    "departamento": "Cesar",
+    "codigo_dane": "20228",
+    "municipio": "Curumaní"
+  },
+  {
+    "departamento": "Cesar",
+    "codigo_dane": "20238",
+    "municipio": "El Copey"
+  },
+  {
+    "departamento": "Cesar",
+    "codigo_dane": "20250",
+    "municipio": "El Paso"
+  },
+  {
+    "departamento": "Cesar",
+    "codigo_dane": "20295",
+    "municipio": "Gamarra"
+  },
+  {
+    "departamento": "Cesar",
+    "codigo_dane": "20310",
+    "municipio": "González"
+  },
+  {
+    "departamento": "Cesar",
+    "codigo_dane": "20383",
+    "municipio": "La Gloria"
+  },
+  {
+    "departamento": "Cesar",
+    "codigo_dane": "20400",
+    "municipio": "La Jagua De Ibirico"
+  },
+  {
+    "departamento": "Cesar",
+    "codigo_dane": "20443",
+    "municipio": "Manaure"
+  },
+  {
+    "departamento": "Cesar",
+    "codigo_dane": "20517",
+    "municipio": "Pailitas"
+  },
+  {
+    "departamento": "Cesar",
+    "codigo_dane": "20550",
+    "municipio": "Pelaya"
+  },
+  {
+    "departamento": "Cesar",
+    "codigo_dane": "20570",
+    "municipio": "Pueblo Bello"
+  },
+  {
+    "departamento": "Cesar",
+    "codigo_dane": "20614",
+    "municipio": "Río De Oro"
+  },
+  {
+    "departamento": "Cesar",
+    "codigo_dane": "20621",
+    "municipio": "La Paz"
+  },
+  {
+    "departamento": "Cesar",
+    "codigo_dane": "20710",
+    "municipio": "San Alberto"
+  },
+  {
+    "departamento": "Cesar",
+    "codigo_dane": "20750",
+    "municipio": "San Diego"
+  },
+  {
+    "departamento": "Cesar",
+    "codigo_dane": "20770",
+    "municipio": "San Martín"
+  },
+  {
+    "departamento": "Cesar",
+    "codigo_dane": "20787",
+    "municipio": "Tamalameque"
+  },
+  {
+    "departamento": "Choco",
+    "codigo_dane": "27001",
+    "municipio": "Quibdó"
+  },
+  {
+    "departamento": "Choco",
+    "codigo_dane": "27006",
+    "municipio": "Acandí"
+  },
+  {
+    "departamento": "Choco",
+    "codigo_dane": "27025",
+    "municipio": "Alto Baudó"
+  },
+  {
+    "departamento": "Choco",
+    "codigo_dane": "27050",
+    "municipio": "Atrato"
+  },
+  {
+    "departamento": "Choco",
+    "codigo_dane": "27073",
+    "municipio": "Bagadó"
+  },
+  {
+    "departamento": "Choco",
+    "codigo_dane": "27075",
+    "municipio": "Bahía Solano"
+  },
+  {
+    "departamento": "Choco",
+    "codigo_dane": "27077",
+    "municipio": "Bajo Baudó"
+  },
+  {
+    "departamento": "Choco",
+    "codigo_dane": "27099",
+    "municipio": "Bojaya"
+  },
+  {
+    "departamento": "Choco",
+    "codigo_dane": "27135",
+    "municipio": "El Cantón Del San Pablo"
+  },
+  {
+    "departamento": "Choco",
+    "codigo_dane": "27150",
+    "municipio": "Carmen Del Darién"
+  },
+  {
+    "departamento": "Choco",
+    "codigo_dane": "27160",
+    "municipio": "Cértegui"
+  },
+  {
+    "departamento": "Choco",
+    "codigo_dane": "27205",
+    "municipio": "Condoto"
+  },
+  {
+    "departamento": "Choco",
+    "codigo_dane": "27245",
+    "municipio": "El Carmen De Atrato"
+  },
+  {
+    "departamento": "Choco",
+    "codigo_dane": "27250",
+    "municipio": "El Litoral Del San Juan"
+  },
+  {
+    "departamento": "Choco",
+    "codigo_dane": "27361",
+    "municipio": "Istmina"
+  },
+  {
+    "departamento": "Choco",
+    "codigo_dane": "27372",
+    "municipio": "Juradó"
+  },
+  {
+    "departamento": "Choco",
+    "codigo_dane": "27413",
+    "municipio": "Lloró"
+  },
+  {
+    "departamento": "Choco",
+    "codigo_dane": "27425",
+    "municipio": "Medio Atrato"
+  },
+  {
+    "departamento": "Choco",
+    "codigo_dane": "27430",
+    "municipio": "Medio Baudó"
+  },
+  {
+    "departamento": "Choco",
+    "codigo_dane": "27450",
+    "municipio": "Medio San Juan"
+  },
+  {
+    "departamento": "Choco",
+    "codigo_dane": "27491",
+    "municipio": "Nóvita"
+  },
+  {
+    "departamento": "Choco",
+    "codigo_dane": "27495",
+    "municipio": "Nuquí"
+  },
+  {
+    "departamento": "Choco",
+    "codigo_dane": "27580",
+    "municipio": "Río Iró"
+  },
+  {
+    "departamento": "Choco",
+    "codigo_dane": "27600",
+    "municipio": "Río Quito"
+  },
+  {
+    "departamento": "Choco",
+    "codigo_dane": "27615",
+    "municipio": "Riosucio"
+  },
+  {
+    "departamento": "Choco",
+    "codigo_dane": "27660",
+    "municipio": "San José Del Palmar"
+  },
+  {
+    "departamento": "Choco",
+    "codigo_dane": "27745",
+    "municipio": "Sipí"
+  },
+  {
+    "departamento": "Choco",
+    "codigo_dane": "27787",
+    "municipio": "Tadó"
+  },
+  {
+    "departamento": "Choco",
+    "codigo_dane": "27800",
+    "municipio": "Unguía"
+  },
+  {
+    "departamento": "Choco",
+    "codigo_dane": "27810",
+    "municipio": "Unión Panamericana"
+  },
+  {
+    "departamento": "Cordoba",
+    "codigo_dane": "23001",
+    "municipio": "Montería"
+  },
+  {
+    "departamento": "Cordoba",
+    "codigo_dane": "23068",
+    "municipio": "Ayapel"
+  },
+  {
+    "departamento": "Cordoba",
+    "codigo_dane": "23079",
+    "municipio": "Buenavista"
+  },
+  {
+    "departamento": "Cordoba",
+    "codigo_dane": "23090",
+    "municipio": "Canalete"
+  },
+  {
+    "departamento": "Cordoba",
+    "codigo_dane": "23162",
+    "municipio": "Cereté"
+  },
+  {
+    "departamento": "Cordoba",
+    "codigo_dane": "23168",
+    "municipio": "Chimá"
+  },
+  {
+    "departamento": "Cordoba",
+    "codigo_dane": "23182",
+    "municipio": "Chinú"
+  },
+  {
+    "departamento": "Cordoba",
+    "codigo_dane": "23189",
+    "municipio": "Ciénaga De Oro"
+  },
+  {
+    "departamento": "Cordoba",
+    "codigo_dane": "23300",
+    "municipio": "Cotorra"
+  },
+  {
+    "departamento": "Cordoba",
+    "codigo_dane": "23350",
+    "municipio": "La Apartada"
+  },
+  {
+    "departamento": "Cordoba",
+    "codigo_dane": "23417",
+    "municipio": "Lorica"
+  },
+  {
+    "departamento": "Cordoba",
+    "codigo_dane": "23419",
+    "municipio": "Los Córdobas"
+  },
+  {
+    "departamento": "Cordoba",
+    "codigo_dane": "23464",
+    "municipio": "Momil"
+  },
+  {
+    "departamento": "Cordoba",
+    "codigo_dane": "23466",
+    "municipio": "Montelíbano"
+  },
+  {
+    "departamento": "Cordoba",
+    "codigo_dane": "23500",
+    "municipio": "Moñitos"
+  },
+  {
+    "departamento": "Cordoba",
+    "codigo_dane": "23555",
+    "municipio": "Planeta Rica"
+  },
+  {
+    "departamento": "Cordoba",
+    "codigo_dane": "23570",
+    "municipio": "Pueblo Nuevo"
+  },
+  {
+    "departamento": "Cordoba",
+    "codigo_dane": "23574",
+    "municipio": "Puerto Escondido"
+  },
+  {
+    "departamento": "Cordoba",
+    "codigo_dane": "23580",
+    "municipio": "Puerto Libertador"
+  },
+  {
+    "departamento": "Cordoba",
+    "codigo_dane": "23586",
+    "municipio": "Purísima"
+  },
+  {
+    "departamento": "Cordoba",
+    "codigo_dane": "23660",
+    "municipio": "Sahagún"
+  },
+  {
+    "departamento": "Cordoba",
+    "codigo_dane": "23670",
+    "municipio": "San Andrés Sotavento"
+  },
+  {
+    "departamento": "Cordoba",
+    "codigo_dane": "23672",
+    "municipio": "San Antero"
+  },
+  {
+    "departamento": "Cordoba",
+    "codigo_dane": "23675",
+    "municipio": "San Bernardo Del Viento"
+  },
+  {
+    "departamento": "Cordoba",
+    "codigo_dane": "23678",
+    "municipio": "San Carlos"
+  },
+  {
+    "departamento": "Cordoba",
+    "codigo_dane": "23682",
+    "municipio": "San José De Uré"
+  },
+  {
+    "departamento": "Cordoba",
+    "codigo_dane": "23686",
+    "municipio": "San Pelayo"
+  },
+  {
+    "departamento": "Cordoba",
+    "codigo_dane": "23807",
+    "municipio": "Tierralta"
+  },
+  {
+    "departamento": "Cordoba",
+    "codigo_dane": "23815",
+    "municipio": "Tuchín"
+  },
+  {
+    "departamento": "Cordoba",
+    "codigo_dane": "23855",
+    "municipio": "Valencia"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25001",
+    "municipio": "Agua De Dios"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25019",
+    "municipio": "Albán"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25035",
+    "municipio": "Anapoima"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25040",
+    "municipio": "Anolaima"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25053",
+    "municipio": "Arbeláez"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25086",
+    "municipio": "Beltrán"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25095",
+    "municipio": "Bituima"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25099",
+    "municipio": "Bojacá"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25120",
+    "municipio": "Cabrera"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25123",
+    "municipio": "Cachipay"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25126",
+    "municipio": "Cajicá"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25148",
+    "municipio": "Caparrapí"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25151",
+    "municipio": "Caqueza"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25154",
+    "municipio": "Carmen De Carupa"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25168",
+    "municipio": "Chaguaní"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25175",
+    "municipio": "Chía"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25178",
+    "municipio": "Chipaque"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25181",
+    "municipio": "Choachí"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25183",
+    "municipio": "Chocontá"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25200",
+    "municipio": "Cogua"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25214",
+    "municipio": "Cota"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25224",
+    "municipio": "Cucunubá"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25245",
+    "municipio": "El Colegio"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25258",
+    "municipio": "El Peñón"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25260",
+    "municipio": "El Rosal"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25269",
+    "municipio": "Facatativá"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25279",
+    "municipio": "Fomeque"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25281",
+    "municipio": "Fosca"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25286",
+    "municipio": "Funza"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25288",
+    "municipio": "Fúquene"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25290",
+    "municipio": "Fusagasugá"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25293",
+    "municipio": "Gachala"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25295",
+    "municipio": "Gachancipá"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25297",
+    "municipio": "Gachetá"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25299",
+    "municipio": "Gama"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25307",
+    "municipio": "Girardot"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25312",
+    "municipio": "Granada"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25317",
+    "municipio": "Guachetá"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25320",
+    "municipio": "Guaduas"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25322",
+    "municipio": "Guasca"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25324",
+    "municipio": "Guataquí"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25326",
+    "municipio": "Guatavita"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25328",
+    "municipio": "Guayabal De Siquima"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25335",
+    "municipio": "Guayabetal"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25339",
+    "municipio": "Gutiérrez"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25368",
+    "municipio": "Jerusalén"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25372",
+    "municipio": "Junín"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25377",
+    "municipio": "La Calera"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25386",
+    "municipio": "La Mesa"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25394",
+    "municipio": "La Palma"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25398",
+    "municipio": "La Peña"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25402",
+    "municipio": "La Vega"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25407",
+    "municipio": "Lenguazaque"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25426",
+    "municipio": "Macheta"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25430",
+    "municipio": "Madrid"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25436",
+    "municipio": "Manta"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25438",
+    "municipio": "Medina"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25473",
+    "municipio": "Mosquera"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25483",
+    "municipio": "Nariño"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25486",
+    "municipio": "Nemocón"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25488",
+    "municipio": "Nilo"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25489",
+    "municipio": "Nimaima"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25491",
+    "municipio": "Nocaima"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25506",
+    "municipio": "Venecia"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25513",
+    "municipio": "Pacho"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25518",
+    "municipio": "Paime"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25524",
+    "municipio": "Pandi"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25530",
+    "municipio": "Paratebueno"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25535",
+    "municipio": "Pasca"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25572",
+    "municipio": "Puerto Salgar"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25580",
+    "municipio": "Pulí"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25592",
+    "municipio": "Quebradanegra"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25594",
+    "municipio": "Quetame"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25596",
+    "municipio": "Quipile"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25599",
+    "municipio": "Apulo"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25612",
+    "municipio": "Ricaurte"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25645",
+    "municipio": "San Antonio Del Tequendama"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25649",
+    "municipio": "San Bernardo"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25653",
+    "municipio": "San Cayetano"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25658",
+    "municipio": "San Francisco"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25662",
+    "municipio": "San Juan De Río Seco"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25718",
+    "municipio": "Sasaima"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25736",
+    "municipio": "Sesquilé"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25740",
+    "municipio": "Sibaté"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25743",
+    "municipio": "Silvania"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25745",
+    "municipio": "Simijaca"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25754",
+    "municipio": "Soacha"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25758",
+    "municipio": "Sopó"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25769",
+    "municipio": "Subachoque"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25772",
+    "municipio": "Suesca"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25777",
+    "municipio": "Supatá"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25779",
+    "municipio": "Susa"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25781",
+    "municipio": "Sutatausa"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25785",
+    "municipio": "Tabio"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25793",
+    "municipio": "Tausa"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25797",
+    "municipio": "Tena"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25799",
+    "municipio": "Tenjo"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25805",
+    "municipio": "Tibacuy"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25807",
+    "municipio": "Tibirita"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25815",
+    "municipio": "Tocaima"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25817",
+    "municipio": "Tocancipá"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25823",
+    "municipio": "Topaipí"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25839",
+    "municipio": "Ubalá"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25841",
+    "municipio": "Ubaque"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25843",
+    "municipio": "Villa De San Diego De Ubate"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25845",
+    "municipio": "Une"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25851",
+    "municipio": "Útica"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25862",
+    "municipio": "Vergara"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25867",
+    "municipio": "Vianí"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25871",
+    "municipio": "Villagómez"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25873",
+    "municipio": "Villapinzón"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25875",
+    "municipio": "Villeta"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25878",
+    "municipio": "Viotá"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25885",
+    "municipio": "Yacopí"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25898",
+    "municipio": "Zipacón"
+  },
+  {
+    "departamento": "Cundinamarca",
+    "codigo_dane": "25899",
+    "municipio": "Zipaquirá"
+  },
+  {
+    "departamento": "Guainia",
+    "codigo_dane": "94001",
+    "municipio": "Inírida"
+  },
+  {
+    "departamento": "Guainia",
+    "codigo_dane": "94343",
+    "municipio": "Barranco Minas"
+  },
+  {
+    "departamento": "Guainia",
+    "codigo_dane": "94663",
+    "municipio": "Mapiripana"
+  },
+  {
+    "departamento": "Guainia",
+    "codigo_dane": "94883",
+    "municipio": "San Felipe"
+  },
+  {
+    "departamento": "Guainia",
+    "codigo_dane": "94884",
+    "municipio": "Puerto Colombia"
+  },
+  {
+    "departamento": "Guainia",
+    "codigo_dane": "94885",
+    "municipio": "La Guadalupe"
+  },
+  {
+    "departamento": "Guainia",
+    "codigo_dane": "94886",
+    "municipio": "Cacahual"
+  },
+  {
+    "departamento": "Guainia",
+    "codigo_dane": "94887",
+    "municipio": "Pana Pana"
+  },
+  {
+    "departamento": "Guainia",
+    "codigo_dane": "94888",
+    "municipio": "Morichal"
+  },
+  {
+    "departamento": "Guaviare",
+    "codigo_dane": "95001",
+    "municipio": "San José Del Guaviare"
+  },
+  {
+    "departamento": "Guaviare",
+    "codigo_dane": "95015",
+    "municipio": "Calamar"
+  },
+  {
+    "departamento": "Guaviare",
+    "codigo_dane": "95025",
+    "municipio": "El Retorno"
+  },
+  {
+    "departamento": "Guaviare",
+    "codigo_dane": "95200",
+    "municipio": "Miraflores"
+  },
+  {
+    "departamento": "Huila",
+    "codigo_dane": "41001",
+    "municipio": "Neiva"
+  },
+  {
+    "departamento": "Huila",
+    "codigo_dane": "41006",
+    "municipio": "Acevedo"
+  },
+  {
+    "departamento": "Huila",
+    "codigo_dane": "41013",
+    "municipio": "Agrado"
+  },
+  {
+    "departamento": "Huila",
+    "codigo_dane": "41016",
+    "municipio": "Aipe"
+  },
+  {
+    "departamento": "Huila",
+    "codigo_dane": "41020",
+    "municipio": "Algeciras"
+  },
+  {
+    "departamento": "Huila",
+    "codigo_dane": "41026",
+    "municipio": "Altamira"
+  },
+  {
+    "departamento": "Huila",
+    "codigo_dane": "41078",
+    "municipio": "Baraya"
+  },
+  {
+    "departamento": "Huila",
+    "codigo_dane": "41132",
+    "municipio": "Campoalegre"
+  },
+  {
+    "departamento": "Huila",
+    "codigo_dane": "41206",
+    "municipio": "Colombia"
+  },
+  {
+    "departamento": "Huila",
+    "codigo_dane": "41244",
+    "municipio": "Elías"
+  },
+  {
+    "departamento": "Huila",
+    "codigo_dane": "41298",
+    "municipio": "Garzón"
+  },
+  {
+    "departamento": "Huila",
+    "codigo_dane": "41306",
+    "municipio": "Gigante"
+  },
+  {
+    "departamento": "Huila",
+    "codigo_dane": "41319",
+    "municipio": "Guadalupe"
+  },
+  {
+    "departamento": "Huila",
+    "codigo_dane": "41349",
+    "municipio": "Hobo"
+  },
+  {
+    "departamento": "Huila",
+    "codigo_dane": "41357",
+    "municipio": "Iquira"
+  },
+  {
+    "departamento": "Huila",
+    "codigo_dane": "41359",
+    "municipio": "Isnos"
+  },
+  {
+    "departamento": "Huila",
+    "codigo_dane": "41378",
+    "municipio": "La Argentina"
+  },
+  {
+    "departamento": "Huila",
+    "codigo_dane": "41396",
+    "municipio": "La Plata"
+  },
+  {
+    "departamento": "Huila",
+    "codigo_dane": "41483",
+    "municipio": "Nátaga"
+  },
+  {
+    "departamento": "Huila",
+    "codigo_dane": "41503",
+    "municipio": "Oporapa"
+  },
+  {
+    "departamento": "Huila",
+    "codigo_dane": "41518",
+    "municipio": "Paicol"
+  },
+  {
+    "departamento": "Huila",
+    "codigo_dane": "41524",
+    "municipio": "Palermo"
+  },
+  {
+    "departamento": "Huila",
+    "codigo_dane": "41530",
+    "municipio": "Palestina"
+  },
+  {
+    "departamento": "Huila",
+    "codigo_dane": "41548",
+    "municipio": "Pital"
+  },
+  {
+    "departamento": "Huila",
+    "codigo_dane": "41551",
+    "municipio": "Pitalito"
+  },
+  {
+    "departamento": "Huila",
+    "codigo_dane": "41615",
+    "municipio": "Rivera"
+  },
+  {
+    "departamento": "Huila",
+    "codigo_dane": "41660",
+    "municipio": "Saladoblanco"
+  },
+  {
+    "departamento": "Huila",
+    "codigo_dane": "41668",
+    "municipio": "San Agustín"
+  },
+  {
+    "departamento": "Huila",
+    "codigo_dane": "41676",
+    "municipio": "Santa María"
+  },
+  {
+    "departamento": "Huila",
+    "codigo_dane": "41770",
+    "municipio": "Suaza"
+  },
+  {
+    "departamento": "Huila",
+    "codigo_dane": "41791",
+    "municipio": "Tarqui"
+  },
+  {
+    "departamento": "Huila",
+    "codigo_dane": "41797",
+    "municipio": "Tesalia"
+  },
+  {
+    "departamento": "Huila",
+    "codigo_dane": "41799",
+    "municipio": "Tello"
+  },
+  {
+    "departamento": "Huila",
+    "codigo_dane": "41801",
+    "municipio": "Teruel"
+  },
+  {
+    "departamento": "Huila",
+    "codigo_dane": "41807",
+    "municipio": "Timaná"
+  },
+  {
+    "departamento": "Huila",
+    "codigo_dane": "41872",
+    "municipio": "Villavieja"
+  },
+  {
+    "departamento": "Huila",
+    "codigo_dane": "41885",
+    "municipio": "Yaguará"
+  },
+  {
+    "departamento": "La Guajira",
+    "codigo_dane": "44001",
+    "municipio": "Riohacha"
+  },
+  {
+    "departamento": "La Guajira",
+    "codigo_dane": "44035",
+    "municipio": "Albania"
+  },
+  {
+    "departamento": "La Guajira",
+    "codigo_dane": "44078",
+    "municipio": "Barrancas"
+  },
+  {
+    "departamento": "La Guajira",
+    "codigo_dane": "44090",
+    "municipio": "Dibulla"
+  },
+  {
+    "departamento": "La Guajira",
+    "codigo_dane": "44098",
+    "municipio": "Distracción"
+  },
+  {
+    "departamento": "La Guajira",
+    "codigo_dane": "44110",
+    "municipio": "El Molino"
+  },
+  {
+    "departamento": "La Guajira",
+    "codigo_dane": "44279",
+    "municipio": "Fonseca"
+  },
+  {
+    "departamento": "La Guajira",
+    "codigo_dane": "44378",
+    "municipio": "Hatonuevo"
+  },
+  {
+    "departamento": "La Guajira",
+    "codigo_dane": "44420",
+    "municipio": "La Jagua Del Pilar"
+  },
+  {
+    "departamento": "La Guajira",
+    "codigo_dane": "44430",
+    "municipio": "Maicao"
+  },
+  {
+    "departamento": "La Guajira",
+    "codigo_dane": "44560",
+    "municipio": "Manaure"
+  },
+  {
+    "departamento": "La Guajira",
+    "codigo_dane": "44650",
+    "municipio": "San Juan Del Cesar"
+  },
+  {
+    "departamento": "La Guajira",
+    "codigo_dane": "44847",
+    "municipio": "Uribia"
+  },
+  {
+    "departamento": "La Guajira",
+    "codigo_dane": "44855",
+    "municipio": "Urumita"
+  },
+  {
+    "departamento": "La Guajira",
+    "codigo_dane": "44874",
+    "municipio": "Villanueva"
+  },
+  {
+    "departamento": "Magdalena",
+    "codigo_dane": "47001",
+    "municipio": "Santa Marta"
+  },
+  {
+    "departamento": "Magdalena",
+    "codigo_dane": "47030",
+    "municipio": "Algarrobo"
+  },
+  {
+    "departamento": "Magdalena",
+    "codigo_dane": "47053",
+    "municipio": "Aracataca"
+  },
+  {
+    "departamento": "Magdalena",
+    "codigo_dane": "47058",
+    "municipio": "Ariguaní"
+  },
+  {
+    "departamento": "Magdalena",
+    "codigo_dane": "47161",
+    "municipio": "Cerro San Antonio"
+  },
+  {
+    "departamento": "Magdalena",
+    "codigo_dane": "47170",
+    "municipio": "Chivolo"
+  },
+  {
+    "departamento": "Magdalena",
+    "codigo_dane": "47189",
+    "municipio": "Ciénaga"
+  },
+  {
+    "departamento": "Magdalena",
+    "codigo_dane": "47205",
+    "municipio": "Concordia"
+  },
+  {
+    "departamento": "Magdalena",
+    "codigo_dane": "47245",
+    "municipio": "El Banco"
+  },
+  {
+    "departamento": "Magdalena",
+    "codigo_dane": "47258",
+    "municipio": "El Piñon"
+  },
+  {
+    "departamento": "Magdalena",
+    "codigo_dane": "47268",
+    "municipio": "El Retén"
+  },
+  {
+    "departamento": "Magdalena",
+    "codigo_dane": "47288",
+    "municipio": "Fundación"
+  },
+  {
+    "departamento": "Magdalena",
+    "codigo_dane": "47318",
+    "municipio": "Guamal"
+  },
+  {
+    "departamento": "Magdalena",
+    "codigo_dane": "47460",
+    "municipio": "Nueva Granada"
+  },
+  {
+    "departamento": "Magdalena",
+    "codigo_dane": "47541",
+    "municipio": "Pedraza"
+  },
+  {
+    "departamento": "Magdalena",
+    "codigo_dane": "47545",
+    "municipio": "Pijiño Del Carmen"
+  },
+  {
+    "departamento": "Magdalena",
+    "codigo_dane": "47551",
+    "municipio": "Pivijay"
+  },
+  {
+    "departamento": "Magdalena",
+    "codigo_dane": "47555",
+    "municipio": "Plato"
+  },
+  {
+    "departamento": "Magdalena",
+    "codigo_dane": "47570",
+    "municipio": "Puebloviejo"
+  },
+  {
+    "departamento": "Magdalena",
+    "codigo_dane": "47605",
+    "municipio": "Remolino"
+  },
+  {
+    "departamento": "Magdalena",
+    "codigo_dane": "47660",
+    "municipio": "Sabanas De San Angel"
+  },
+  {
+    "departamento": "Magdalena",
+    "codigo_dane": "47675",
+    "municipio": "Salamina"
+  },
+  {
+    "departamento": "Magdalena",
+    "codigo_dane": "47692",
+    "municipio": "San Sebastián De Buenavista"
+  },
+  {
+    "departamento": "Magdalena",
+    "codigo_dane": "47703",
+    "municipio": "San Zenón"
+  },
+  {
+    "departamento": "Magdalena",
+    "codigo_dane": "47707",
+    "municipio": "Santa Ana"
+  },
+  {
+    "departamento": "Magdalena",
+    "codigo_dane": "47720",
+    "municipio": "Santa Bárbara De Pinto"
+  },
+  {
+    "departamento": "Magdalena",
+    "codigo_dane": "47745",
+    "municipio": "Sitionuevo"
+  },
+  {
+    "departamento": "Magdalena",
+    "codigo_dane": "47798",
+    "municipio": "Tenerife"
+  },
+  {
+    "departamento": "Magdalena",
+    "codigo_dane": "47960",
+    "municipio": "Zapayán"
+  },
+  {
+    "departamento": "Magdalena",
+    "codigo_dane": "47980",
+    "municipio": "Zona Bananera"
+  },
+  {
+    "departamento": "Meta",
+    "codigo_dane": "50001",
+    "municipio": "Villavicencio"
+  },
+  {
+    "departamento": "Meta",
+    "codigo_dane": "50006",
+    "municipio": "Acacías"
+  },
+  {
+    "departamento": "Meta",
+    "codigo_dane": "50110",
+    "municipio": "Barranca De Upía"
+  },
+  {
+    "departamento": "Meta",
+    "codigo_dane": "50124",
+    "municipio": "Cabuyaro"
+  },
+  {
+    "departamento": "Meta",
+    "codigo_dane": "50150",
+    "municipio": "Castilla La Nueva"
+  },
+  {
+    "departamento": "Meta",
+    "codigo_dane": "50223",
+    "municipio": "Cubarral"
+  },
+  {
+    "departamento": "Meta",
+    "codigo_dane": "50226",
+    "municipio": "Cumaral"
+  },
+  {
+    "departamento": "Meta",
+    "codigo_dane": "50245",
+    "municipio": "El Calvario"
+  },
+  {
+    "departamento": "Meta",
+    "codigo_dane": "50251",
+    "municipio": "El Castillo"
+  },
+  {
+    "departamento": "Meta",
+    "codigo_dane": "50270",
+    "municipio": "El Dorado"
+  },
+  {
+    "departamento": "Meta",
+    "codigo_dane": "50287",
+    "municipio": "Fuente De Oro"
+  },
+  {
+    "departamento": "Meta",
+    "codigo_dane": "50313",
+    "municipio": "Granada"
+  },
+  {
+    "departamento": "Meta",
+    "codigo_dane": "50318",
+    "municipio": "Guamal"
+  },
+  {
+    "departamento": "Meta",
+    "codigo_dane": "50325",
+    "municipio": "Mapiripán"
+  },
+  {
+    "departamento": "Meta",
+    "codigo_dane": "50330",
+    "municipio": "Mesetas"
+  },
+  {
+    "departamento": "Meta",
+    "codigo_dane": "50350",
+    "municipio": "La Macarena"
+  },
+  {
+    "departamento": "Meta",
+    "codigo_dane": "50370",
+    "municipio": "Uribe"
+  },
+  {
+    "departamento": "Meta",
+    "codigo_dane": "50400",
+    "municipio": "Lejanías"
+  },
+  {
+    "departamento": "Meta",
+    "codigo_dane": "50450",
+    "municipio": "Puerto Concordia"
+  },
+  {
+    "departamento": "Meta",
+    "codigo_dane": "50568",
+    "municipio": "Puerto Gaitán"
+  },
+  {
+    "departamento": "Meta",
+    "codigo_dane": "50573",
+    "municipio": "Puerto López"
+  },
+  {
+    "departamento": "Meta",
+    "codigo_dane": "50577",
+    "municipio": "Puerto Lleras"
+  },
+  {
+    "departamento": "Meta",
+    "codigo_dane": "50590",
+    "municipio": "Puerto Rico"
+  },
+  {
+    "departamento": "Meta",
+    "codigo_dane": "50606",
+    "municipio": "Restrepo"
+  },
+  {
+    "departamento": "Meta",
+    "codigo_dane": "50680",
+    "municipio": "San Carlos De Guaroa"
+  },
+  {
+    "departamento": "Meta",
+    "codigo_dane": "50683",
+    "municipio": "San Juan De Arama"
+  },
+  {
+    "departamento": "Meta",
+    "codigo_dane": "50686",
+    "municipio": "San Juanito"
+  },
+  {
+    "departamento": "Meta",
+    "codigo_dane": "50689",
+    "municipio": "San Martín"
+  },
+  {
+    "departamento": "Meta",
+    "codigo_dane": "50711",
+    "municipio": "Vistahermosa"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52001",
+    "municipio": "Pasto"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52019",
+    "municipio": "Albán"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52022",
+    "municipio": "Aldana"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52036",
+    "municipio": "Ancuyá"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52051",
+    "municipio": "Arboleda"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52079",
+    "municipio": "Barbacoas"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52083",
+    "municipio": "Belén"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52110",
+    "municipio": "Buesaco"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52203",
+    "municipio": "Colón"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52207",
+    "municipio": "Consaca"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52210",
+    "municipio": "Contadero"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52215",
+    "municipio": "Córdoba"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52224",
+    "municipio": "Cuaspud"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52227",
+    "municipio": "Cumbal"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52233",
+    "municipio": "Cumbitara"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52240",
+    "municipio": "Chachagüí"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52250",
+    "municipio": "El Charco"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52254",
+    "municipio": "El Peñol"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52256",
+    "municipio": "El Rosario"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52258",
+    "municipio": "El Tablón De Gómez"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52260",
+    "municipio": "El Tambo"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52287",
+    "municipio": "Funes"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52317",
+    "municipio": "Guachucal"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52320",
+    "municipio": "Guaitarilla"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52323",
+    "municipio": "Gualmatán"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52352",
+    "municipio": "Iles"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52354",
+    "municipio": "Imués"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52356",
+    "municipio": "Ipiales"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52378",
+    "municipio": "La Cruz"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52381",
+    "municipio": "La Florida"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52385",
+    "municipio": "La Llanada"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52390",
+    "municipio": "La Tola"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52399",
+    "municipio": "La Unión"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52405",
+    "municipio": "Leiva"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52411",
+    "municipio": "Linares"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52418",
+    "municipio": "Los Andes"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52427",
+    "municipio": "Magüi"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52435",
+    "municipio": "Mallama"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52473",
+    "municipio": "Mosquera"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52480",
+    "municipio": "Nariño"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52490",
+    "municipio": "Olaya Herrera"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52506",
+    "municipio": "Ospina"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52520",
+    "municipio": "Francisco Pizarro"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52540",
+    "municipio": "Policarpa"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52560",
+    "municipio": "Potosí"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52565",
+    "municipio": "Providencia"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52573",
+    "municipio": "Puerres"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52585",
+    "municipio": "Pupiales"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52612",
+    "municipio": "Ricaurte"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52621",
+    "municipio": "Roberto Payán"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52678",
+    "municipio": "Samaniego"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52683",
+    "municipio": "Sandoná"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52685",
+    "municipio": "San Bernardo"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52687",
+    "municipio": "San Lorenzo"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52693",
+    "municipio": "San Pablo"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52694",
+    "municipio": "San Pedro De Cartago"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52696",
+    "municipio": "Santa Bárbara"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52699",
+    "municipio": "Santacruz"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52720",
+    "municipio": "Sapuyes"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52786",
+    "municipio": "Taminango"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52788",
+    "municipio": "Tangua"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52835",
+    "municipio": "San Andres De Tumaco"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52838",
+    "municipio": "Túquerres"
+  },
+  {
+    "departamento": "Nariño",
+    "codigo_dane": "52885",
+    "municipio": "Yacuanquer"
+  },
+  {
+    "departamento": "Norte de Santander",
+    "codigo_dane": "54001",
+    "municipio": "Cúcuta"
+  },
+  {
+    "departamento": "Norte de Santander",
+    "codigo_dane": "54003",
+    "municipio": "Abrego"
+  },
+  {
+    "departamento": "Norte de Santander",
+    "codigo_dane": "54051",
+    "municipio": "Arboledas"
+  },
+  {
+    "departamento": "Norte de Santander",
+    "codigo_dane": "54099",
+    "municipio": "Bochalema"
+  },
+  {
+    "departamento": "Norte de Santander",
+    "codigo_dane": "54109",
+    "municipio": "Bucarasica"
+  },
+  {
+    "departamento": "Norte de Santander",
+    "codigo_dane": "54125",
+    "municipio": "Cácota"
+  },
+  {
+    "departamento": "Norte de Santander",
+    "codigo_dane": "54128",
+    "municipio": "Cachirá"
+  },
+  {
+    "departamento": "Norte de Santander",
+    "codigo_dane": "54172",
+    "municipio": "Chinácota"
+  },
+  {
+    "departamento": "Norte de Santander",
+    "codigo_dane": "54174",
+    "municipio": "Chitagá"
+  },
+  {
+    "departamento": "Norte de Santander",
+    "codigo_dane": "54206",
+    "municipio": "Convención"
+  },
+  {
+    "departamento": "Norte de Santander",
+    "codigo_dane": "54223",
+    "municipio": "Cucutilla"
+  },
+  {
+    "departamento": "Norte de Santander",
+    "codigo_dane": "54239",
+    "municipio": "Durania"
+  },
+  {
+    "departamento": "Norte de Santander",
+    "codigo_dane": "54245",
+    "municipio": "El Carmen"
+  },
+  {
+    "departamento": "Norte de Santander",
+    "codigo_dane": "54250",
+    "municipio": "El Tarra"
+  },
+  {
+    "departamento": "Norte de Santander",
+    "codigo_dane": "54261",
+    "municipio": "El Zulia"
+  },
+  {
+    "departamento": "Norte de Santander",
+    "codigo_dane": "54313",
+    "municipio": "Gramalote"
+  },
+  {
+    "departamento": "Norte de Santander",
+    "codigo_dane": "54344",
+    "municipio": "Hacarí"
+  },
+  {
+    "departamento": "Norte de Santander",
+    "codigo_dane": "54347",
+    "municipio": "Herrán"
+  },
+  {
+    "departamento": "Norte de Santander",
+    "codigo_dane": "54377",
+    "municipio": "Labateca"
+  },
+  {
+    "departamento": "Norte de Santander",
+    "codigo_dane": "54385",
+    "municipio": "La Esperanza"
+  },
+  {
+    "departamento": "Norte de Santander",
+    "codigo_dane": "54398",
+    "municipio": "La Playa"
+  },
+  {
+    "departamento": "Norte de Santander",
+    "codigo_dane": "54405",
+    "municipio": "Los Patios"
+  },
+  {
+    "departamento": "Norte de Santander",
+    "codigo_dane": "54418",
+    "municipio": "Lourdes"
+  },
+  {
+    "departamento": "Norte de Santander",
+    "codigo_dane": "54480",
+    "municipio": "Mutiscua"
+  },
+  {
+    "departamento": "Norte de Santander",
+    "codigo_dane": "54498",
+    "municipio": "Ocaña"
+  },
+  {
+    "departamento": "Norte de Santander",
+    "codigo_dane": "54518",
+    "municipio": "Pamplona"
+  },
+  {
+    "departamento": "Norte de Santander",
+    "codigo_dane": "54520",
+    "municipio": "Pamplonita"
+  },
+  {
+    "departamento": "Norte de Santander",
+    "codigo_dane": "54553",
+    "municipio": "Puerto Santander"
+  },
+  {
+    "departamento": "Norte de Santander",
+    "codigo_dane": "54599",
+    "municipio": "Ragonvalia"
+  },
+  {
+    "departamento": "Norte de Santander",
+    "codigo_dane": "54660",
+    "municipio": "Salazar"
+  },
+  {
+    "departamento": "Norte de Santander",
+    "codigo_dane": "54670",
+    "municipio": "San Calixto"
+  },
+  {
+    "departamento": "Norte de Santander",
+    "codigo_dane": "54673",
+    "municipio": "San Cayetano"
+  },
+  {
+    "departamento": "Norte de Santander",
+    "codigo_dane": "54680",
+    "municipio": "Santiago"
+  },
+  {
+    "departamento": "Norte de Santander",
+    "codigo_dane": "54720",
+    "municipio": "Sardinata"
+  },
+  {
+    "departamento": "Norte de Santander",
+    "codigo_dane": "54743",
+    "municipio": "Silos"
+  },
+  {
+    "departamento": "Norte de Santander",
+    "codigo_dane": "54800",
+    "municipio": "Teorama"
+  },
+  {
+    "departamento": "Norte de Santander",
+    "codigo_dane": "54810",
+    "municipio": "Tibú"
+  },
+  {
+    "departamento": "Norte de Santander",
+    "codigo_dane": "54820",
+    "municipio": "Toledo"
+  },
+  {
+    "departamento": "Norte de Santander",
+    "codigo_dane": "54871",
+    "municipio": "Villa Caro"
+  },
+  {
+    "departamento": "Norte de Santander",
+    "codigo_dane": "54874",
+    "municipio": "Villa Del Rosario"
+  },
+  {
+    "departamento": "Putumayo",
+    "codigo_dane": "86001",
+    "municipio": "Mocoa"
+  },
+  {
+    "departamento": "Putumayo",
+    "codigo_dane": "86219",
+    "municipio": "Colón"
+  },
+  {
+    "departamento": "Putumayo",
+    "codigo_dane": "86320",
+    "municipio": "Orito"
+  },
+  {
+    "departamento": "Putumayo",
+    "codigo_dane": "86568",
+    "municipio": "Puerto Asís"
+  },
+  {
+    "departamento": "Putumayo",
+    "codigo_dane": "86569",
+    "municipio": "Puerto Caicedo"
+  },
+  {
+    "departamento": "Putumayo",
+    "codigo_dane": "86571",
+    "municipio": "Puerto Guzmán"
+  },
+  {
+    "departamento": "Putumayo",
+    "codigo_dane": "86573",
+    "municipio": "Puerto Leguízamo"
+  },
+  {
+    "departamento": "Putumayo",
+    "codigo_dane": "86749",
+    "municipio": "Sibundoy"
+  },
+  {
+    "departamento": "Putumayo",
+    "codigo_dane": "86755",
+    "municipio": "San Francisco"
+  },
+  {
+    "departamento": "Putumayo",
+    "codigo_dane": "86757",
+    "municipio": "San Miguel"
+  },
+  {
+    "departamento": "Putumayo",
+    "codigo_dane": "86760",
+    "municipio": "Santiago"
+  },
+  {
+    "departamento": "Putumayo",
+    "codigo_dane": "86865",
+    "municipio": "Valle Del Guamuez"
+  },
+  {
+    "departamento": "Putumayo",
+    "codigo_dane": "86885",
+    "municipio": "Villagarzón"
+  },
+  {
+    "departamento": "Quindio",
+    "codigo_dane": "63001",
+    "municipio": "Armenia"
+  },
+  {
+    "departamento": "Quindio",
+    "codigo_dane": "63111",
+    "municipio": "Buenavista"
+  },
+  {
+    "departamento": "Quindio",
+    "codigo_dane": "63130",
+    "municipio": "Calarca"
+  },
+  {
+    "departamento": "Quindio",
+    "codigo_dane": "63190",
+    "municipio": "Circasia"
+  },
+  {
+    "departamento": "Quindio",
+    "codigo_dane": "63212",
+    "municipio": "Córdoba"
+  },
+  {
+    "departamento": "Quindio",
+    "codigo_dane": "63272",
+    "municipio": "Filandia"
+  },
+  {
+    "departamento": "Quindio",
+    "codigo_dane": "63302",
+    "municipio": "Génova"
+  },
+  {
+    "departamento": "Quindio",
+    "codigo_dane": "63401",
+    "municipio": "La Tebaida"
+  },
+  {
+    "departamento": "Quindio",
+    "codigo_dane": "63470",
+    "municipio": "Montenegro"
+  },
+  {
+    "departamento": "Quindio",
+    "codigo_dane": "63548",
+    "municipio": "Pijao"
+  },
+  {
+    "departamento": "Quindio",
+    "codigo_dane": "63594",
+    "municipio": "Quimbaya"
+  },
+  {
+    "departamento": "Quindio",
+    "codigo_dane": "63690",
+    "municipio": "Salento"
+  },
+  {
+    "departamento": "Risaralda",
+    "codigo_dane": "66001",
+    "municipio": "Pereira"
+  },
+  {
+    "departamento": "Risaralda",
+    "codigo_dane": "66045",
+    "municipio": "Apía"
+  },
+  {
+    "departamento": "Risaralda",
+    "codigo_dane": "66075",
+    "municipio": "Balboa"
+  },
+  {
+    "departamento": "Risaralda",
+    "codigo_dane": "66088",
+    "municipio": "Belén De Umbría"
+  },
+  {
+    "departamento": "Risaralda",
+    "codigo_dane": "66170",
+    "municipio": "Dosquebradas"
+  },
+  {
+    "departamento": "Risaralda",
+    "codigo_dane": "66318",
+    "municipio": "Guática"
+  },
+  {
+    "departamento": "Risaralda",
+    "codigo_dane": "66383",
+    "municipio": "La Celia"
+  },
+  {
+    "departamento": "Risaralda",
+    "codigo_dane": "66400",
+    "municipio": "La Virginia"
+  },
+  {
+    "departamento": "Risaralda",
+    "codigo_dane": "66440",
+    "municipio": "Marsella"
+  },
+  {
+    "departamento": "Risaralda",
+    "codigo_dane": "66456",
+    "municipio": "Mistrató"
+  },
+  {
+    "departamento": "Risaralda",
+    "codigo_dane": "66572",
+    "municipio": "Pueblo Rico"
+  },
+  {
+    "departamento": "Risaralda",
+    "codigo_dane": "66594",
+    "municipio": "Quinchía"
+  },
+  {
+    "departamento": "Risaralda",
+    "codigo_dane": "66682",
+    "municipio": "Santa Rosa De Cabal"
+  },
+  {
+    "departamento": "Risaralda",
+    "codigo_dane": "66687",
+    "municipio": "Santuario"
+  },
+  {
+    "departamento": "San Andres",
+    "codigo_dane": "88001",
+    "municipio": "San Andrés"
+  },
+  {
+    "departamento": "San Andres",
+    "codigo_dane": "88564",
+    "municipio": "Providencia"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68001",
+    "municipio": "Bucaramanga"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68013",
+    "municipio": "Aguada"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68020",
+    "municipio": "Albania"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68051",
+    "municipio": "Aratoca"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68077",
+    "municipio": "Barbosa"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68079",
+    "municipio": "Barichara"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68081",
+    "municipio": "Barrancabermeja"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68092",
+    "municipio": "Betulia"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68101",
+    "municipio": "Bolívar"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68121",
+    "municipio": "Cabrera"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68132",
+    "municipio": "California"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68147",
+    "municipio": "Capitanejo"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68152",
+    "municipio": "Carcasí"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68160",
+    "municipio": "Cepitá"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68162",
+    "municipio": "Cerrito"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68167",
+    "municipio": "Charalá"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68169",
+    "municipio": "Charta"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68176",
+    "municipio": "Chima"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68179",
+    "municipio": "Chipatá"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68190",
+    "municipio": "Cimitarra"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68207",
+    "municipio": "Concepción"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68209",
+    "municipio": "Confines"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68211",
+    "municipio": "Contratación"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68217",
+    "municipio": "Coromoro"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68229",
+    "municipio": "Curití"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68235",
+    "municipio": "El Carmen De Chucurí"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68245",
+    "municipio": "El Guacamayo"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68250",
+    "municipio": "El Peñón"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68255",
+    "municipio": "El Playón"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68264",
+    "municipio": "Encino"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68266",
+    "municipio": "Enciso"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68271",
+    "municipio": "Florián"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68276",
+    "municipio": "Floridablanca"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68296",
+    "municipio": "Galán"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68298",
+    "municipio": "Gambita"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68307",
+    "municipio": "Girón"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68318",
+    "municipio": "Guaca"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68320",
+    "municipio": "Guadalupe"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68322",
+    "municipio": "Guapotá"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68324",
+    "municipio": "Guavatá"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68327",
+    "municipio": "Güepsa"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68344",
+    "municipio": "Hato"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68368",
+    "municipio": "Jesús María"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68370",
+    "municipio": "Jordán"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68377",
+    "municipio": "La Belleza"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68385",
+    "municipio": "Landázuri"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68397",
+    "municipio": "La Paz"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68406",
+    "municipio": "Lebrija"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68418",
+    "municipio": "Los Santos"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68425",
+    "municipio": "Macaravita"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68432",
+    "municipio": "Málaga"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68444",
+    "municipio": "Matanza"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68464",
+    "municipio": "Mogotes"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68468",
+    "municipio": "Molagavita"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68498",
+    "municipio": "Ocamonte"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68500",
+    "municipio": "Oiba"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68502",
+    "municipio": "Onzaga"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68522",
+    "municipio": "Palmar"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68524",
+    "municipio": "Palmas Del Socorro"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68533",
+    "municipio": "Páramo"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68547",
+    "municipio": "Piedecuesta"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68549",
+    "municipio": "Pinchote"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68572",
+    "municipio": "Puente Nacional"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68573",
+    "municipio": "Puerto Parra"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68575",
+    "municipio": "Puerto Wilches"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68615",
+    "municipio": "Rionegro"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68655",
+    "municipio": "Sabana De Torres"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68669",
+    "municipio": "San Andrés"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68673",
+    "municipio": "San Benito"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68679",
+    "municipio": "San Gil"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68682",
+    "municipio": "San Joaquín"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68684",
+    "municipio": "San José De Miranda"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68686",
+    "municipio": "San Miguel"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68689",
+    "municipio": "San Vicente De Chucurí"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68705",
+    "municipio": "Santa Bárbara"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68720",
+    "municipio": "Santa Helena Del Opón"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68745",
+    "municipio": "Simacota"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68755",
+    "municipio": "Socorro"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68770",
+    "municipio": "Suaita"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68773",
+    "municipio": "Sucre"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68780",
+    "municipio": "Suratá"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68820",
+    "municipio": "Tona"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68855",
+    "municipio": "Valle De San José"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68861",
+    "municipio": "Vélez"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68867",
+    "municipio": "Vetas"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68872",
+    "municipio": "Villanueva"
+  },
+  {
+    "departamento": "Santander",
+    "codigo_dane": "68895",
+    "municipio": "Zapatoca"
+  },
+  {
+    "departamento": "Sucre",
+    "codigo_dane": "70001",
+    "municipio": "Sincelejo"
+  },
+  {
+    "departamento": "Sucre",
+    "codigo_dane": "70110",
+    "municipio": "Buenavista"
+  },
+  {
+    "departamento": "Sucre",
+    "codigo_dane": "70124",
+    "municipio": "Caimito"
+  },
+  {
+    "departamento": "Sucre",
+    "codigo_dane": "70204",
+    "municipio": "Coloso"
+  },
+  {
+    "departamento": "Sucre",
+    "codigo_dane": "70215",
+    "municipio": "Corozal"
+  },
+  {
+    "departamento": "Sucre",
+    "codigo_dane": "70221",
+    "municipio": "Coveñas"
+  },
+  {
+    "departamento": "Sucre",
+    "codigo_dane": "70230",
+    "municipio": "Chalán"
+  },
+  {
+    "departamento": "Sucre",
+    "codigo_dane": "70233",
+    "municipio": "El Roble"
+  },
+  {
+    "departamento": "Sucre",
+    "codigo_dane": "70235",
+    "municipio": "Galeras"
+  },
+  {
+    "departamento": "Sucre",
+    "codigo_dane": "70265",
+    "municipio": "Guaranda"
+  },
+  {
+    "departamento": "Sucre",
+    "codigo_dane": "70400",
+    "municipio": "La Unión"
+  },
+  {
+    "departamento": "Sucre",
+    "codigo_dane": "70418",
+    "municipio": "Los Palmitos"
+  },
+  {
+    "departamento": "Sucre",
+    "codigo_dane": "70429",
+    "municipio": "Majagual"
+  },
+  {
+    "departamento": "Sucre",
+    "codigo_dane": "70473",
+    "municipio": "Morroa"
+  },
+  {
+    "departamento": "Sucre",
+    "codigo_dane": "70508",
+    "municipio": "Ovejas"
+  },
+  {
+    "departamento": "Sucre",
+    "codigo_dane": "70523",
+    "municipio": "Palmito"
+  },
+  {
+    "departamento": "Sucre",
+    "codigo_dane": "70670",
+    "municipio": "Sampués"
+  },
+  {
+    "departamento": "Sucre",
+    "codigo_dane": "70678",
+    "municipio": "San Benito Abad"
+  },
+  {
+    "departamento": "Sucre",
+    "codigo_dane": "70702",
+    "municipio": "San Juan De Betulia"
+  },
+  {
+    "departamento": "Sucre",
+    "codigo_dane": "70708",
+    "municipio": "San Marcos"
+  },
+  {
+    "departamento": "Sucre",
+    "codigo_dane": "70713",
+    "municipio": "San Onofre"
+  },
+  {
+    "departamento": "Sucre",
+    "codigo_dane": "70717",
+    "municipio": "San Pedro"
+  },
+  {
+    "departamento": "Sucre",
+    "codigo_dane": "70742",
+    "municipio": "San Luis De Sincé"
+  },
+  {
+    "departamento": "Sucre",
+    "codigo_dane": "70771",
+    "municipio": "Sucre"
+  },
+  {
+    "departamento": "Sucre",
+    "codigo_dane": "70820",
+    "municipio": "Santiago De Tolú"
+  },
+  {
+    "departamento": "Sucre",
+    "codigo_dane": "70823",
+    "municipio": "Tolú Viejo"
+  },
+  {
+    "departamento": "Tolima",
+    "codigo_dane": "73001",
+    "municipio": "Ibagué"
+  },
+  {
+    "departamento": "Tolima",
+    "codigo_dane": "73024",
+    "municipio": "Alpujarra"
+  },
+  {
+    "departamento": "Tolima",
+    "codigo_dane": "73026",
+    "municipio": "Alvarado"
+  },
+  {
+    "departamento": "Tolima",
+    "codigo_dane": "73030",
+    "municipio": "Ambalema"
+  },
+  {
+    "departamento": "Tolima",
+    "codigo_dane": "73043",
+    "municipio": "Anzoátegui"
+  },
+  {
+    "departamento": "Tolima",
+    "codigo_dane": "73055",
+    "municipio": "Armero"
+  },
+  {
+    "departamento": "Tolima",
+    "codigo_dane": "73067",
+    "municipio": "Ataco"
+  },
+  {
+    "departamento": "Tolima",
+    "codigo_dane": "73124",
+    "municipio": "Cajamarca"
+  },
+  {
+    "departamento": "Tolima",
+    "codigo_dane": "73148",
+    "municipio": "Carmen De Apicalá"
+  },
+  {
+    "departamento": "Tolima",
+    "codigo_dane": "73152",
+    "municipio": "Casabianca"
+  },
+  {
+    "departamento": "Tolima",
+    "codigo_dane": "73168",
+    "municipio": "Chaparral"
+  },
+  {
+    "departamento": "Tolima",
+    "codigo_dane": "73200",
+    "municipio": "Coello"
+  },
+  {
+    "departamento": "Tolima",
+    "codigo_dane": "73217",
+    "municipio": "Coyaima"
+  },
+  {
+    "departamento": "Tolima",
+    "codigo_dane": "73226",
+    "municipio": "Cunday"
+  },
+  {
+    "departamento": "Tolima",
+    "codigo_dane": "73236",
+    "municipio": "Dolores"
+  },
+  {
+    "departamento": "Tolima",
+    "codigo_dane": "73268",
+    "municipio": "Espinal"
+  },
+  {
+    "departamento": "Tolima",
+    "codigo_dane": "73270",
+    "municipio": "Falan"
+  },
+  {
+    "departamento": "Tolima",
+    "codigo_dane": "73275",
+    "municipio": "Flandes"
+  },
+  {
+    "departamento": "Tolima",
+    "codigo_dane": "73283",
+    "municipio": "Fresno"
+  },
+  {
+    "departamento": "Tolima",
+    "codigo_dane": "73319",
+    "municipio": "Guamo"
+  },
+  {
+    "departamento": "Tolima",
+    "codigo_dane": "73347",
+    "municipio": "Herveo"
+  },
+  {
+    "departamento": "Tolima",
+    "codigo_dane": "73349",
+    "municipio": "Honda"
+  },
+  {
+    "departamento": "Tolima",
+    "codigo_dane": "73352",
+    "municipio": "Icononzo"
+  },
+  {
+    "departamento": "Tolima",
+    "codigo_dane": "73408",
+    "municipio": "Lérida"
+  },
+  {
+    "departamento": "Tolima",
+    "codigo_dane": "73411",
+    "municipio": "Líbano"
+  },
+  {
+    "departamento": "Tolima",
+    "codigo_dane": "73443",
+    "municipio": "San Sebastián De Mariquita"
+  },
+  {
+    "departamento": "Tolima",
+    "codigo_dane": "73449",
+    "municipio": "Melgar"
+  },
+  {
+    "departamento": "Tolima",
+    "codigo_dane": "73461",
+    "municipio": "Murillo"
+  },
+  {
+    "departamento": "Tolima",
+    "codigo_dane": "73483",
+    "municipio": "Natagaima"
+  },
+  {
+    "departamento": "Tolima",
+    "codigo_dane": "73504",
+    "municipio": "Ortega"
+  },
+  {
+    "departamento": "Tolima",
+    "codigo_dane": "73520",
+    "municipio": "Palocabildo"
+  },
+  {
+    "departamento": "Tolima",
+    "codigo_dane": "73547",
+    "municipio": "Piedras"
+  },
+  {
+    "departamento": "Tolima",
+    "codigo_dane": "73555",
+    "municipio": "Planadas"
+  },
+  {
+    "departamento": "Tolima",
+    "codigo_dane": "73563",
+    "municipio": "Prado"
+  },
+  {
+    "departamento": "Tolima",
+    "codigo_dane": "73585",
+    "municipio": "Purificación"
+  },
+  {
+    "departamento": "Tolima",
+    "codigo_dane": "73616",
+    "municipio": "Rioblanco"
+  },
+  {
+    "departamento": "Tolima",
+    "codigo_dane": "73622",
+    "municipio": "Roncesvalles"
+  },
+  {
+    "departamento": "Tolima",
+    "codigo_dane": "73624",
+    "municipio": "Rovira"
+  },
+  {
+    "departamento": "Tolima",
+    "codigo_dane": "73671",
+    "municipio": "Saldaña"
+  },
+  {
+    "departamento": "Tolima",
+    "codigo_dane": "73675",
+    "municipio": "San Antonio"
+  },
+  {
+    "departamento": "Tolima",
+    "codigo_dane": "73678",
+    "municipio": "San Luis"
+  },
+  {
+    "departamento": "Tolima",
+    "codigo_dane": "73686",
+    "municipio": "Santa Isabel"
+  },
+  {
+    "departamento": "Tolima",
+    "codigo_dane": "73770",
+    "municipio": "Suárez"
+  },
+  {
+    "departamento": "Tolima",
+    "codigo_dane": "73854",
+    "municipio": "Valle De San Juan"
+  },
+  {
+    "departamento": "Tolima",
+    "codigo_dane": "73861",
+    "municipio": "Venadillo"
+  },
+  {
+    "departamento": "Tolima",
+    "codigo_dane": "73870",
+    "municipio": "Villahermosa"
+  },
+  {
+    "departamento": "Tolima",
+    "codigo_dane": "73873",
+    "municipio": "Villarrica"
+  },
+  {
+    "departamento": "Valle",
+    "codigo_dane": "76001",
+    "municipio": "Cali"
+  },
+  {
+    "departamento": "Valle",
+    "codigo_dane": "76020",
+    "municipio": "Alcalá"
+  },
+  {
+    "departamento": "Valle",
+    "codigo_dane": "76036",
+    "municipio": "Andalucía"
+  },
+  {
+    "departamento": "Valle",
+    "codigo_dane": "76041",
+    "municipio": "Ansermanuevo"
+  },
+  {
+    "departamento": "Valle",
+    "codigo_dane": "76054",
+    "municipio": "Argelia"
+  },
+  {
+    "departamento": "Valle",
+    "codigo_dane": "76100",
+    "municipio": "Bolívar"
+  },
+  {
+    "departamento": "Valle",
+    "codigo_dane": "76109",
+    "municipio": "Buenaventura"
+  },
+  {
+    "departamento": "Valle",
+    "codigo_dane": "76111",
+    "municipio": "Guadalajara De Buga"
+  },
+  {
+    "departamento": "Valle",
+    "codigo_dane": "76113",
+    "municipio": "Bugalagrande"
+  },
+  {
+    "departamento": "Valle",
+    "codigo_dane": "76122",
+    "municipio": "Caicedonia"
+  },
+  {
+    "departamento": "Valle",
+    "codigo_dane": "76126",
+    "municipio": "Calima"
+  },
+  {
+    "departamento": "Valle",
+    "codigo_dane": "76130",
+    "municipio": "Candelaria"
+  },
+  {
+    "departamento": "Valle",
+    "codigo_dane": "76147",
+    "municipio": "Cartago"
+  },
+  {
+    "departamento": "Valle",
+    "codigo_dane": "76233",
+    "municipio": "Dagua"
+  },
+  {
+    "departamento": "Valle",
+    "codigo_dane": "76243",
+    "municipio": "El Águila"
+  },
+  {
+    "departamento": "Valle",
+    "codigo_dane": "76246",
+    "municipio": "El Cairo"
+  },
+  {
+    "departamento": "Valle",
+    "codigo_dane": "76248",
+    "municipio": "El Cerrito"
+  },
+  {
+    "departamento": "Valle",
+    "codigo_dane": "76250",
+    "municipio": "El Dovio"
+  },
+  {
+    "departamento": "Valle",
+    "codigo_dane": "76275",
+    "municipio": "Florida"
+  },
+  {
+    "departamento": "Valle",
+    "codigo_dane": "76306",
+    "municipio": "Ginebra"
+  },
+  {
+    "departamento": "Valle",
+    "codigo_dane": "76318",
+    "municipio": "Guacarí"
+  },
+  {
+    "departamento": "Valle",
+    "codigo_dane": "76364",
+    "municipio": "Jamundí"
+  },
+  {
+    "departamento": "Valle",
+    "codigo_dane": "76377",
+    "municipio": "La Cumbre"
+  },
+  {
+    "departamento": "Valle",
+    "codigo_dane": "76400",
+    "municipio": "La Unión"
+  },
+  {
+    "departamento": "Valle",
+    "codigo_dane": "76403",
+    "municipio": "La Victoria"
+  },
+  {
+    "departamento": "Valle",
+    "codigo_dane": "76497",
+    "municipio": "Obando"
+  },
+  {
+    "departamento": "Valle",
+    "codigo_dane": "76520",
+    "municipio": "Palmira"
+  },
+  {
+    "departamento": "Valle",
+    "codigo_dane": "76563",
+    "municipio": "Pradera"
+  },
+  {
+    "departamento": "Valle",
+    "codigo_dane": "76606",
+    "municipio": "Restrepo"
+  },
+  {
+    "departamento": "Valle",
+    "codigo_dane": "76616",
+    "municipio": "Riofrío"
+  },
+  {
+    "departamento": "Valle",
+    "codigo_dane": "76622",
+    "municipio": "Roldanillo"
+  },
+  {
+    "departamento": "Valle",
+    "codigo_dane": "76670",
+    "municipio": "San Pedro"
+  },
+  {
+    "departamento": "Valle",
+    "codigo_dane": "76736",
+    "municipio": "Sevilla"
+  },
+  {
+    "departamento": "Valle",
+    "codigo_dane": "76823",
+    "municipio": "Toro"
+  },
+  {
+    "departamento": "Valle",
+    "codigo_dane": "76828",
+    "municipio": "Trujillo"
+  },
+  {
+    "departamento": "Valle",
+    "codigo_dane": "76834",
+    "municipio": "Tuluá"
+  },
+  {
+    "departamento": "Valle",
+    "codigo_dane": "76845",
+    "municipio": "Ulloa"
+  },
+  {
+    "departamento": "Valle",
+    "codigo_dane": "76863",
+    "municipio": "Versalles"
+  },
+  {
+    "departamento": "Valle",
+    "codigo_dane": "76869",
+    "municipio": "Vijes"
+  },
+  {
+    "departamento": "Valle",
+    "codigo_dane": "76890",
+    "municipio": "Yotoco"
+  },
+  {
+    "departamento": "Valle",
+    "codigo_dane": "76892",
+    "municipio": "Yumbo"
+  },
+  {
+    "departamento": "Valle",
+    "codigo_dane": "76895",
+    "municipio": "Zarzal"
+  },
+  {
+    "departamento": "Vaupes",
+    "codigo_dane": "97001",
+    "municipio": "Mitú"
+  },
+  {
+    "departamento": "Vaupes",
+    "codigo_dane": "97161",
+    "municipio": "Caruru"
+  },
+  {
+    "departamento": "Vaupes",
+    "codigo_dane": "97511",
+    "municipio": "Pacoa"
+  },
+  {
+    "departamento": "Vaupes",
+    "codigo_dane": "97666",
+    "municipio": "Taraira"
+  },
+  {
+    "departamento": "Vaupes",
+    "codigo_dane": "97777",
+    "municipio": "Papunaua"
+  },
+  {
+    "departamento": "Vaupes",
+    "codigo_dane": "97889",
+    "municipio": "Yavaraté"
+  },
+  {
+    "departamento": "Vichada",
+    "codigo_dane": "99001",
+    "municipio": "Puerto Carreño"
+  },
+  {
+    "departamento": "Vichada",
+    "codigo_dane": "99524",
+    "municipio": "La Primavera"
+  },
+  {
+    "departamento": "Vichada",
+    "codigo_dane": "99624",
+    "municipio": "Santa Rosalía"
+  },
+  {
+    "departamento": "Vichada",
+    "codigo_dane": "99773",
+    "municipio": "Cumaribo"
+  }
+]
